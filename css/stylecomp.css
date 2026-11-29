@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Galindo&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+.cards-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    justify-content: center;
+    width: 750px;
+    gap: 1px;
+    margin:0 auto;
+}
+
+.card {
+  background-color:#FFF3D6;
+  width:100%; 
+  border: 1px solid #FAD77E;
+  border-radius: 14px;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+
+}
+
+
+.card img {
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  object-position:center;
+  display: block;
+}
+
+
+.card-body {
+ padding: 12px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+
+.card-title {
+    color: #E65100;
+    font-size: 24px;
+    margin-bottom: 6px;
+    font-family: "Josefin Sans", sans-serif;
+}
+
+.card-text {
+    color: black;
+  font-size: 16px;
+  line-height: 1.3;
+  margin-bottom: 10px;
+   font-family: "Instrument Sans", sans-serif;
+}
+
+.btn-solid{
+    background-color:#FFF3D6 ;
+    color:#E65100;
+     font-family: "Josefin Sans", sans-serif;
+}
+
+aside{
+    display:flex;
+    align-items: center;
+}  
+
+
+aside div{
+    margin: auto;
+    width: 242px;
+    height: 1076px;
+}
+
+.main-explo{
+    display:grid;
+    grid-template-columns: 1fr 3fr;
+    justify-content: center;
+}
+
+.ad2{
+    max-width: 81rem;
+    max-height: 12rem;
+    margin: clamp(1rem,8vw,10rem);
+    
+}

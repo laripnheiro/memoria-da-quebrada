@@ -1,37 +1,25 @@
-/* =====================================
-   PÁGINA SOBRE - MEMÓRIA DE QUEBRADA
-===================================== */
+@import url('https://fonts.googleapis.com/css2?family=Galindo&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 
-/* =====================================
-   FONTES - GOOGLE FONTS
-===================================== */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 
-@import url('https://fonts.googleapis.com/css2?family=Galindo&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Josefin+Sans:wght@100..700&family=Instrument+Sans:wght@400..700&display=swap');
-
-/* =====================================
-   TIPOGRAFIA
-===================================== */
-
-/* Títulos principais */
 .sobre-page h1,
 .sobre-page h2 {
     font-family: 'Galindo', sans-serif;
     font-weight: 400;
 }
 
-/* Subtítulos */
 .sobre-page h3 {
     font-family: 'Josefin Sans', sans-serif;
     font-weight: 600;
 }
 
-/* Textos e parágrafos */
 .sobre-page p {
     font-family: 'Poppins', sans-serif;
 }
 
-/* Botões, etiquetas e informações */
+
 .sobre-page a,
 .sobre-page .sobre-tag,
 .sobre-page .titulo-secao span,
@@ -43,7 +31,6 @@
     color: #2D1D1A;
 }
 
-/* BANNER PRINCIPAL */
 
 .sobre-hero {
     background-color: #2D1D1A;
@@ -114,7 +101,6 @@
     object-fit: contain;
 }
 
-/* INTRODUÇÃO */
 
 .sobre-introducao {
     background-color: #FFE8B0;
@@ -127,7 +113,6 @@
     line-height: 1.6;
 }
 
-/* TÍTULOS DAS SEÇÕES */
 
 .titulo-secao {
     text-align: center;
@@ -162,7 +147,6 @@
     color: #000000;
 }
 
-/* SOBRE O PROJETO */
 
 .sobre-projeto {
     background-color: #2D1D1A;
@@ -187,7 +171,6 @@
     line-height: 1.8;
 }
 
-/* COMO FAZEMOS */
 
 .sobre-como {
     background-color: #FFE8B0;
@@ -221,7 +204,7 @@
     margin-bottom: 0;
 }
 
-/* EQUIPE */
+
 
 .sobre-equipe {
     background-color: #2D1D1A;
@@ -265,7 +248,6 @@
     margin-bottom: 0;
 }
 
-/* PARCEIROS */
 
 .sobre-parceiros {
     background-color: #FFE8B0;
@@ -286,7 +268,6 @@
     object-fit: contain;
 }
 
-/* RESPONSIVIDADE */
 
 @media (max-width: 767px) {
 
