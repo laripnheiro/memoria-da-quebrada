@@ -1,0 +1,344 @@
+/* =====================================
+   PÁGINA SOBRE - MEMÓRIA DE QUEBRADA
+===================================== */
+
+
+/* =====================================
+   FONTES - GOOGLE FONTS
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Galindo&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Josefin+Sans:wght@100..700&family=Instrument+Sans:wght@400..700&display=swap');
+
+/* =====================================
+   TIPOGRAFIA
+===================================== */
+
+/* Títulos principais */
+.sobre-page h1,
+.sobre-page h2 {
+    font-family: 'Galindo', sans-serif;
+    font-weight: 400;
+}
+
+/* Subtítulos */
+.sobre-page h3 {
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: 600;
+}
+
+/* Textos e parágrafos */
+.sobre-page p {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Botões, etiquetas e informações */
+.sobre-page a,
+.sobre-page .sobre-tag,
+.sobre-page .titulo-secao span,
+.sobre-page .equipe-info {
+    font-family: 'Instrument Sans', sans-serif;
+}
+
+.sobre-page {
+    color: #2D1D1A;
+}
+
+/* BANNER PRINCIPAL */
+
+.sobre-hero {
+    background-color: #2D1D1A;
+    color: #FFF9EB;
+    padding: 65px 0;
+    overflow: hidden;
+}
+
+.sobre-tag {
+    display: inline-block;
+    color: #E65100;
+    border-bottom: 2px solid #E65100;
+    padding-bottom: 8px;
+    margin-bottom: 30px;
+}
+
+.hero-conteudo h1 {
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: bold;
+    line-height: 1.2;
+    max-width: 600px;
+    margin-bottom: 25px;
+}
+
+.hero-conteudo h1 span {
+    color: #FFC400;
+}
+
+.hero-conteudo p {
+    font-size: 16px;
+    max-width: 450px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-amarelo {
+    display: inline-block;
+    background-color: #FFC400;
+    color: #2D1D1A;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-amarelo:hover {
+    background-color: #FFF9EB;
+    color: #2D1D1A;
+}
+
+.hero-imagem {
+    display: flex;
+    align-items: center;
+    
+}
+
+.hero-imagem img {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* INTRODUÇÃO */
+
+.sobre-introducao {
+    background-color: #FFE8B0;
+    padding: 45px 15px;
+}
+
+.sobre-introducao h2 {
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+/* TÍTULOS DAS SEÇÕES */
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo-secao span {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.titulo-secao h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.titulo-secao p {
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.titulo-claro {
+    color: #FFF9EB;
+}
+
+.titulo-escuro {
+    color: #000000;
+}
+
+/* SOBRE O PROJETO */
+
+.sobre-projeto {
+    background-color: #2D1D1A;
+    color: #FFF9EB;
+    padding: 60px 0;
+}
+
+.sobre-projeto .titulo-secao {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.sobre-projeto h3 {
+    font-size: 19px;
+    color: #FFF3D6;
+    margin-bottom: 12px;
+}
+
+.sobre-projeto p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* COMO FAZEMOS */
+
+.sobre-como {
+    background-color: #FFE8B0;
+    padding: 60px 0;
+}
+
+.como-card {
+    height: 100%;
+    min-height: 140px;
+    padding: 25px;
+    background-color: #E95B00;
+    color: #FFF9EB;
+    text-align: center;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.como-card:hover {
+    transform: translateY(-4px);
+}
+
+.como-card h3 {
+    font-size: 19px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.como-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* EQUIPE */
+
+.sobre-equipe {
+    background-color: #2D1D1A;
+    padding: 60px 0;
+}
+
+.equipe-card {
+    height: 100%;
+    background-color: #E8DCC6;
+    border-radius: 7px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.equipe-card:hover {
+    transform: translateY(-5px);
+}
+
+.equipe-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.equipe-info {
+    padding: 12px;
+}
+
+.equipe-info h3 {
+    font-size: 15px;
+    font-weight: bold;
+    color: #2D1D1A;
+    margin-bottom: 5px;
+}
+
+.equipe-info p {
+    font-size: 12px;
+    color: #E65100;
+    margin-bottom: 0;
+}
+
+/* PARCEIROS */
+
+.sobre-parceiros {
+    background-color: #FFE8B0;
+    padding: 60px 0;
+}
+
+.parceiro-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 110px;
+}
+
+.parceiro-logo img {
+    max-width: 160px;
+    max-height: 85px;
+    width: 100%;
+    object-fit: contain;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 767px) {
+
+    .sobre-hero {
+        padding: 40px 0;
+    }
+
+    .hero-conteudo {
+        text-align: center;
+    }
+
+    .hero-conteudo p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-botoes {
+        justify-content: center;
+    }
+
+    .hero-imagem {
+        margin-top: 35px;
+    }
+
+    .hero-imagem img {
+        max-width: 300px;
+    }
+
+    .sobre-introducao {
+        padding: 35px 15px;
+    }
+
+    .sobre-introducao h2 {
+        font-size: 17px;
+    }
+
+    .sobre-projeto,
+    .sobre-como,
+    .sobre-equipe,
+    .sobre-parceiros {
+        padding: 45px 0;
+    }
+
+    .titulo-secao h2 {
+        font-size: 24px;
+    }
+
+    .equipe-card img {
+        height: 140px;
+    }
+
+    .equipe-info h3 {
+        font-size: 13px;
+    }
+}
