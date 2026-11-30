@@ -84,8 +84,14 @@ aside div{
 }
 
 .ad2{
-    max-width: 81rem;
-    max-height: 12rem;
-    margin: clamp(1rem,8vw,10rem);
+    max-width: 79rem;
+    max-height: 11rem;
+    margin: clamp(1rem,8vw,5em) clamp(1rem,10vw,10rem);
     
+}
+
+.compar{
+  justify-content: center;
+  background-color: #2D1D1A;
+  padding: clamp(1rem, 3vw, 15rem) clamp(1.25rem, 5vw, 6rem);
 }
