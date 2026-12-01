@@ -33,10 +33,10 @@ git clone https://github.com/SEU-USUARIO/memoria-da-quebrada.git
 cd memoria-da-quebrada
 ```
 
-##Licença
+## Licença
 ### Permissão Educacional e não comercial
 
-##Contribuidores
+## Contribuidores
 * [Laiza Moura]()
 * [Larissa Pinheiro](https://github.com/laripnheiro/)
 * [Thaiara Brasil]()
