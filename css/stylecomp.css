@@ -60,7 +60,6 @@
 }
 
 .btn-solid{
-    background-color:#FFF3D6 ;
     color:#E65100;
      font-family: "Josefin Sans", sans-serif;
 }
@@ -97,9 +96,10 @@ aside div{
 }
 
 .explorar {
-    
+    background-color: #FFF9ED;
     padding: 45px 4% 15px;
 }
+
 
 .explorar-conteudo {
 
@@ -130,6 +130,7 @@ aside div{
     height: 330px;
     object-fit: cover;
     border-radius: 20px;
+    
 }
 
 
@@ -214,4 +215,10 @@ aside div{
     max-width: 750px;
     margin: 0 auto;
     padding-inline: 1rem;
+}
+
+.publi{
+    font-size: 0.7rem;
+    font-family: "intrumental";
+    margin-bottom: 0px;
 }
