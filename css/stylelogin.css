@@ -1,0 +1,65 @@
+.pagina-login{
+    font-family: 'Josefin';
+    background-color: #F2d9A0;
+    background-image: url("../img/fundocasas.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.login-card{
+    width: 100%;
+    max-width: 25rem;
+    background-color: #FFEAB3;
+    overflow: visible;
+}
+
+.login-logo{
+    position:absolute;
+    top: 3rem;
+    left:50%;
+    width: 6rem;
+    height: 6rem;
+    object-fit: cover;
+}
+
+.login-titulo{
+    font-family: 'Galindo';
+    color:#2D1D1A;
+}
+
+.login-card, .form-control{
+    border:none;
+    color: #2D1D1A;
+}
+
+.login-card, .form-control::placeholder{
+    color: #9A8F8A;
+}
+
+.btn-entrar{
+    --bs-btn-active-bg: #CC9400;
+    --bs-btn-active-border-color: #CC9400;
+}
+
+.link-esqueci, .login-cadastro{
+    color:#2D1D1A
+}
+
+.login-cadastro a{
+    color: #2F6FD0;
+}
+
+.login-divisor{
+    color: #3D2E2A
+}
+
+.btn-social{
+    color: #2D1D1A;
+    font-size: 3rem;
+}
+
+.btn-social:hover{
+    color: #E65100;
+}
+
