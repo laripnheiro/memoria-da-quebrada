@@ -10,7 +10,7 @@
     justify-content: center;
     width: 750px;
     gap: 1px;
-    margin:0 auto;
+    margin-top: 9rem;
 }
 
 .card {
@@ -20,7 +20,7 @@
   border-radius: 14px;
   overflow: hidden;
   padding: 0;
-  margin: 0;
+  margin-top: 0;
   display:flex;
   flex-direction:column;
   min-width:0;
@@ -94,4 +94,124 @@ aside div{
   justify-content: center;
   background-color: #2D1D1A;
   padding: clamp(1rem, 3vw, 15rem) clamp(1.25rem, 5vw, 6rem);
+}
+
+.explorar {
+    
+    padding: 45px 4% 15px;
+}
+
+.explorar-conteudo {
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.explorar-texto {
+    font-family: 'Galindo';
+    display: flex;
+    flex-direction: column;
+    gap: 55px;
+}
+
+.explorar-texto h1 {
+    font-family: "Galindo";
+    font-size: 72px;
+    color: #2D1A16;
+    margin: 0;
+}
+
+.explorar-imagem img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+
+
+.pesquisa {
+    display: flex;
+    align-items: center;
+    background-color: #FFDE94;
+    border: 2px solid #49301D;
+    border-radius: 40px;
+    height: 50px;
+    max-width: 500px;
+    overflow: hidden;
+}
+
+.pesquisa input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 0 20px;
+}
+
+.pesquisa button {
+    border: none;
+    background: transparent;
+    padding: 0 18px;
+    cursor: pointer;
+}
+
+.lupa {
+    display: block;
+    width: 17px;
+    height: 17px;
+    border: 2px solid #2D1A16;
+    border-radius: 50%;
+    position: relative;
+}
+
+.lupa::after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 2px;
+    background: #2D1A16;
+    right: -6px;
+    bottom: -3px;
+    transform: rotate(45deg);
+}
+
+
+
+.categorias {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.categorias h3 {
+    font-size: 17px;
+    margin: 0;
+}
+
+.categorias a {
+    background-color: #E65100;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.categorias a:last-child {
+    background-color: #2D1A16;
+}
+
+.cards{
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    padding-inline: 1rem;
 }

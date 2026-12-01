@@ -8,6 +8,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="./css/stylebase.css">
     <link rel="stylesheet" href="./css/stylecomp.css">
+    <link rel="stylesheet" href="./css/styleexplo.css">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
 </head>
@@ -49,6 +50,37 @@
             </div>
         </div>
     </nav>
+<section class="explorar">
+
+        <div class="explorar-conteudo">
+
+            <div class="explorar-texto">
+
+                <h1>Explorar</h1>
+
+                <form class="pesquisa">
+                    <input type="search" aria-label="Pesquisar histórias">
+                    <button type="submit" aria-label="Pesquisar">
+                        <span class="lupa"></span>
+                    </button>
+                </form>
+
+                <div class="categorias">
+                    <h3>Categorias</h3>
+                    <a href="explohis.html">Mais Histórias ↗</a>
+                    <a href="exploin.html">Mais Iniciativas ↗</a>
+                </div>
+
+            </div>
+
+            <div class="explorar-imagem">
+                <img src="./img/imgrua.png"
+                     alt="Rua da comunidade">
+            </div>
+
+        </div>
+        <hr>
+    </section>
 
     <main class="main-explo">
         <aside>
@@ -56,8 +88,10 @@
         </aside>
         <section>
              <article class="cards">
-                <div class="cards-container">
-                        <div class="card">
+                <h2 class="sub-titulo mb-4">Destaques</h2>
+                <h4 class="sub-txt mb-0 mb-3">Histórias</h4>
+                <div class="cards-container mt-2">
+                        <div class="card ">
                             <img src="./img/comunidade.png" class="card-img-top" alt="">
                             <div class="card-body">
                                 <h4 class="card-title">A rua que viu gerações crescerem</h4>
@@ -70,7 +104,7 @@
                             <div class="card-body">
                                 <h4 class="card-title">O samba que une o bairro</h4>
                                 <p class="card-text">A trajetória de um grupo cultural que mantém viva a tradição do samba.</p>
-                                <a href="#" class="btn-solid">Conhecer história</a>
+                                <a href="#" class="btn-solid align-self-start">Conhecer história</a>
                             </div>
                         </div>
                         <div class="card">
@@ -81,6 +115,9 @@
                                 <a href="#" class="btn-solid">Conhecer história</a>
                             </div>
                         </div>
+                        </div>
+                        <h4 class="sub-txt mb-0 mb-3 mt-5">Iniciativas</h4>
+                        <div class="cards-container mt-2">
                         <div class="card">
                             <img src="./img/educacao.png" class="card-img-top" alt="">
                             <div class="card-body">
@@ -103,6 +140,7 @@
                                 <h4 class="card-title">Um filho teu não foge a luta</h4>
                                 <p class="card-text">Uma história sobre as transformações de uma rua ao longo dos anos.</p>
                                 <a href="#" class="btn-solid">Conhecer história</a>
+                            </div>
                             </div>
                         </div>
                     </div>
