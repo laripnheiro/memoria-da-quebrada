@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/stylebase.css">
+    <link rel="stylesheet" href="./css/stylecompar.css">
+
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand mb-0 h1" href="index.html">Memória da quebrada</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav nav-underline mx-auto mb-2 mb-lg-0">
+                    <li  class="nav-item">
+                        <a  class="nav-link" href="index.html">Início</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle " aria-current="page" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Explorar
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="explorar.html">Destaques</a></li>
+                            <li><a class="dropdown-item" href="explohis.html">Histórias</a></li>
+                            <li><a class="dropdown-item" href="exploin.html">Iniciativas</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre.html">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="parceiros.html">Parceiros</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <button class="btn btn-outline-success" type="button">Compartilhar História</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <main class="pagina-compartilhar">
+
+        <section class="banner-compartilhar">
+
+            <div class="container">
+
+                <h1>Compartilhe sua História</h1>
+
+                <p>
+                    Registre histórias e iniciativas que fazem a diferença
+                    na sua comunidade e ajude a preservar a memória da quebrada.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="secao-formulario">
+            <div class="container">
+
+                <div class="formulario-container">
+
+                    <h2>Compartilhe sua história!</h2>
+                    <p class="texto-introducao">
+                        Registre sua história e ajude a preservar a memória
+                        da nossa comunidade.
+                    </p>
+
+                    <form>
+
+                        <!-- TIPO DE PUBLICAÇÃO -->
+                        <div class="mb-4">
+                            <label class="form-label">
+                                O que você deseja adicionar?
+                            </label>
+
+                            <small class="d-block mb-2">
+                                Você pode escolher uma ou ambas as opções.
+                            </small>
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+                                    <label class="opcao-card">
+                                        <input type="checkbox" name="tipo" value="historia">
+
+                                        <span class="icone-opcao">
+                                            <i class="fa-regular fa-book-open"></i>
+                                        </span>
+
+                                        <span>
+                                            <strong>História</strong>
+                                            <small>
+                                                Conte a história de uma pessoa,
+                                                coletivo ou acontecimento.
+                                            </small>
+                                        </span>
+                                    </label>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="opcao-card">
+                                        <input type="checkbox" name="tipo" value="iniciativa">
+
+                                        <span class="icone-opcao">
+                                            <i class="fa-solid fa-people-group"></i>
+                                        </span>
+
+                                        <span>
+                                            <strong>Iniciativa</strong>
+                                            <small>
+                                                Divulgue uma ação, projeto ou
+                                                mobilização que fortalece sua comunidade.
+                                            </small>
+                                        </span>
+                                    </label>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mb-3">
+
+                            <div class="col-md-6">
+                                <label for="autor" class="form-label">
+                                    <i class="fa-solid fa-user"></i>
+                                    Autor
+                                </label>
+
+                                <input type="text" class="form-control" id="autor" placeholder="Nome completo">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="personagem" class="form-label">
+                                    <i class="fa-solid fa-star"></i>
+                                    Personagem
+                                </label>
+
+                                <input type="text" class="form-control" id="personagem"
+                                    placeholder="Nome da pessoa da história ou da iniciativa">
+                            </div>
+
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="imagem" class="form-label">
+                                <i class="fa-solid fa-camera"></i>
+                                Imagem da história ou da iniciativa
+                            </label>
+
+                            <label for="imagem" class="upload-area">
+                                <i class="fa-regular fa-image"></i>
+                                <strong>Adicionar uma imagem</strong>
+                                <small>
+                                    Clique para selecionar uma imagem
+                                </small>
+                                <small>
+                                    Formatos PNG, JPG ou JPEG.
+                                </small>
+                            </label>
+
+                            <input type="file" id="imagem" class="d-none" accept="image/png, image/jpeg">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="titulo" class="form-label">
+                                <i class="fa-solid fa-font"></i>
+                                Título
+                            </label>
+
+                            <input type="text" class="form-control" id="titulo"
+                                placeholder="Dê um título para sua história ou iniciativa">
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="conteudo" class="form-label">
+                                <i class="fa-regular fa-file-lines"></i>
+                                Conteúdo
+                            </label>
+
+                            <textarea class="form-control" id="conteudo" rows="5"
+                                placeholder="Descreva a história ou iniciativa, contando os detalhes, a importância e o impacto na comunidade..."></textarea>
+                        </div>
+
+                        <div class="text-center">
+                            <button type="submit" class="btn-enviar">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                Enviar para análise
+                            </button>
+
+                            <small class="aviso-envio d-block mt-2">
+                                Sua história será revisada antes de ser publicada.
+                            </small>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="footer">
+        <div class="footer-banner"></div>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2 class="navbar-brand">MEMÓRIA DA<br>QUEBRADA</h2>
+                <p class="sub-footer">Histórias que merecem ser contadas</p>
+            </div>
+            <div class="footer-column">
+                <h3>NAVEGUE EM<br>NOSSO SITE</h3>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="explorar.html">Explorar</a></li>
+                    <li><a href="parcerias.html">Parcerias</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>PRECISA DE<br>AJUDA?</h3>
+
+                <ul>
+                    <li><a href="ajuda.html">Perguntas Frequentes</a></li>
+                    <li><a href="ajuda.html">Políticas de Privacidade</a></li>
+                    <li><a href="ajuda.html">LGPD</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h3>MEMÓRIA DA QUEBRADA<br>NAS REDES</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="bx bxl-instagram"></i></a>
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                    <a href="#"><i class="bx bxl-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Memória da Quebrada. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
