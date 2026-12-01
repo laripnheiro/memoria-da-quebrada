@@ -37,9 +37,10 @@ cd memoria-da-quebrada
 ### Permissão Educacional e não comercial
 
 ##Contribuidores
-* Laiza Moura
-* Larissa Pinheiro
-* Thaiara Brasil
-* Lucas Amorim
-* Sofia Videira
+* [Laiza Moura]()
+* [Larissa Pinheiro](https://github.com/laripnheiro/)
+* [Thaiara Brasil]()
+* [Lucas Amorim](https://github.com/amoreca10)
+* [Claudia Hilario](https://github.com/hilllarix)
+* [Sofia Videira](https://github.com/sofiavideira2016-maker)
 
