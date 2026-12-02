@@ -50,7 +50,7 @@
     border-radius: .5rem;
 }
 
-.login-card, .form-control::placeholder{
+.form-control::placeholder{
     color: #9A8F8A;
 }
 
