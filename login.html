@@ -10,44 +10,50 @@
     <link rel="stylesheet" href="./css/stylelogin.css">
     <link rel="stylesheet" href="./css/styleinicio.css">
 </head>
-<body class=" pagina-login d-flex flex-column min-vh-100">
 
-    <main class="d-flex flex-grown-1 align-items-center justify-content-center">
+    <body class="pagina-login d-flex flex-column min-vh-100">
+    <main class="d-flex flex-grow-1 align-items-center justify-content-center">
         <section class="card login-card rounded-4 shadow-lg">
-            <article class="card-body p-4 ">
-            <img src="./img/LogoMdQ.png" alt="Memória da Quebrada" class="login-logo rounded-circle">
+            <article class="card-body p-4">
+                <img src="./img/LogoMdQ.png" alt="Memória da Quebrada"
+                     class="login-logo rounded-circle d-block mx-auto">
+
                 <h2 class="text-center login-titulo">Entrar</h2>
-                <form action="#" method="post" >
+
+                <form action="#" method="post">
                     <div class="mb-3 campo">
-                        <input type="email" class="form-control" id="loginform" placeholder="E-mail">
+                        <input type="email" class="form-control" id="loginform"
+                               placeholder="E-mail" required>
                     </div>
                     <div class="mb-3 campo">
-                        <input type="password" class="form-control" id="password" placeholder="Senha">
+                        <input type="password" class="form-control" id="password"
+                               placeholder="Senha" required>
                     </div>
-                    <button class="btn btn-primary" type="submit" >Entrar</button>
+                    <!-- w-100 = botão com largura total do card -->
+                    <button class="btn btn-primary w-100" type="submit">Entrar</button>
                 </form>
 
                 <div class="text-center mt-3">
                     <a href="#" class="link-esqueci small">Esqueci minha senha</a>
-                <p class="login-cadastro small mt-2 mt-0">
-                    Não possui conta? <a href=""> Cadastre-se!</a>
-                </p>
-
-                <p class="my-4 login-divisor">Ou entre com</p>
+                    <p class="login-cadastro small mt-2">
+                        Não possui conta? <a href="#">Cadastre-se!</a>
+                    </p>
+                    <p class="my-4 login-divisor">Ou entre com</p>
                 </div>
 
                 <div class="d-flex justify-content-center gap-3">
-                    <a href="" class=" btn btn-light rounded-circle btn-social d-grid place-items-center">
-                        <i class="bx bxl-google"></i> </i>
+                    <a href="#" class="btn btn-light rounded-circle btn-social d-grid place-items-center">
+                        <i class="bx bxl-google"></i>
                     </a>
-                    <a href="" class=" btn btn-light rounded-circle btn-social d-grid place-items-center">
+                    <a href="#" class="btn btn-light rounded-circle btn-social d-grid place-items-center">
                         <i class="bx bxl-linkedin"></i>
                     </a>
-                    <a href="" class=" btn btn-light rounded-circle btn-social d-grid place-items-center">
+                    <a href="#" class="btn btn-light rounded-circle btn-social d-grid place-items-center">
                         <i class="bx bxl-apple"></i>
                     </a>
                 </div>
-                </article>
+
+            </article>
         </section>
     </main>
     <footer class="footer">

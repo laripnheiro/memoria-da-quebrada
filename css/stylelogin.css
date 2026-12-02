@@ -1,3 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Galindo&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
 .pagina-login{
     font-family: 'Josefin';
     background-color: #F2d9A0;
@@ -7,30 +13,41 @@
     background-attachment: fixed;
 }
 
-.login-card{
+.login-card {
     width: 100%;
-    max-width: 25rem;
-    background-color: #FFEAB3;
+    max-width: 420px;
+    position: relative;
     overflow: visible;
+    margin-top: 3.5rem;
 }
 
-.login-logo{
-    position:absolute;
-    top: 3rem;
-    left:50%;
-    width: 6rem;
-    height: 6rem;
+.login-logo {
+    width: 96px;
+    height: 96px;
     object-fit: cover;
+    position: absolute;
+    top: -48px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #F2d9A0;       
+    padding: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .15);
 }
-
 .login-titulo{
     font-family: 'Galindo';
     color:#2D1D1A;
 }
 
-.login-card, .form-control{
-    border:none;
+.login-card {
+    border: none;
+}
+
+.form-control {
+    border: none;
     color: #2D1D1A;
+    background-color: #fff;
+    height: 48px;
+    border-radius: .5rem;
 }
 
 .login-card, .form-control::placeholder{
@@ -63,3 +80,10 @@
     color: #E65100;
 }
 
+.login-card .card-body {
+    border-radius: 1rem;
+    background-color: #F2d9A0;
+    padding-top: 5rem;
+    padding-inline: 2rem;
+    padding-bottom: 2rem;
+}
