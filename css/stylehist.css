@@ -1,0 +1,472 @@
+@import url('https://fonts.googleapis.com/css2?family=Galindo&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+
+:root {
+    --laranja: #E65100;
+    --marrom: #2D1D1A;
+    --quase-branco: #FFF9EB;
+    --bege-fundo: #FFF3D6;
+    --amarelo: #FBC107;
+    --amarelo-claro: #FAD77E;
+}
+
+.pagina-parcerias {
+    background-color: var(--bege-fundo);
+    min-height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+.pagina-parcerias * {
+    box-sizing: border-box;
+}
+
+.banner-parcerias {
+    background-image:
+        linear-gradient(
+            rgba(255, 249, 235, 0.25),
+            rgba(255, 249, 235, 0.25)
+        ),
+        url("./img/comunidade1.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 250px;
+    padding: 45px 0 55px;
+}
+
+.banner-parcerias h1 {
+    font-family: 'Galindo', cursive;
+    font-size: 34px;
+    font-weight: normal;
+    color: var(--marrom);
+    margin-bottom: 12px;
+}
+
+.banner-parcerias p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--marrom);
+    max-width: 550px;
+}
+
+.apresentacao-parcerias {
+    padding: 55px 20px 35px;
+    text-align: center;
+}
+
+.texto-apresentacao {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.subtitulo {
+    display: inline-block;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+    color: var(--laranja);
+}
+
+.texto-apresentacao h2 {
+    font-family: 'Galindo', cursive;
+    font-size: 27px;
+    font-weight: normal;
+
+    color: var(--marrom);
+
+    margin: 12px 0 18px;
+}
+
+.texto-apresentacao p {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+
+    line-height: 1.8;
+    color: var(--marrom);
+
+    margin-bottom: 0;
+}
+
+.secao-parceiros {
+    padding: 45px 0 70px;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.titulo-secao h2 {
+    font-family: 'Galindo', cursive;
+    font-size: 26px;
+    font-weight: normal;
+
+    color: var(--marrom);
+    margin-bottom: 12px;
+}
+
+.titulo-secao p {
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 15px;
+
+    color: var(--marrom);
+    margin-bottom: 0;
+}
+
+.card-parceiro {
+    background-color: var(--quase-branco);
+
+    border: 1px solid rgba(230, 81, 0, 0.35);
+    border-radius: 10px;
+
+    padding: 30px 22px;
+    height: 100%;
+
+    text-align: center;
+
+    transition: all 0.3s ease;
+}
+
+.card-parceiro:hover {
+    transform: translateY(-6px);
+
+    background-color: var(--amarelo-claro);
+    border-color: var(--laranja);
+}
+
+.icone-parceiro {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--amarelo-claro);
+    border-radius: 50%;
+
+    margin: 0 auto 20px;
+
+    transition: 0.3s;
+}
+
+.icone-parceiro i {
+    font-size: 27px;
+    color: var(--laranja);
+}
+
+.card-parceiro:hover .icone-parceiro {
+    background-color: var(--quase-branco);
+}
+
+.card-parceiro h3 {
+    font-family: 'Galindo', cursive;
+    font-size: 18px;
+    font-weight: normal;
+
+    color: var(--marrom);
+
+    margin-bottom: 12px;
+}
+
+.card-parceiro p {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 13px;
+
+    line-height: 1.7;
+    color: var(--marrom);
+
+    margin-bottom: 0;
+}
+
+.chamada-parceria {
+    background-color: var(--marrom);
+    width: 100%;
+    padding: 55px 20px;
+    text-align: center;
+    margin-top: 75px;
+}
+
+.chamada-conteudo {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.chamada-icone {
+    color: var(--amarelo);
+    font-size: 38px;
+
+    margin-bottom: 18px;
+}
+
+.chamada-conteudo h2 {
+    font-family: 'Galindo', cursive;
+    font-size: 28px;
+    font-weight: normal;
+
+    color: var(--quase-branco);
+
+    margin-bottom: 18px;
+}
+
+.chamada-conteudo p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+
+    line-height: 1.8;
+    color: var(--quase-branco);
+
+    margin-bottom: 18px;
+}
+
+.frase-destaque {
+    display: block;
+
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+
+    color: var(--amarelo-claro);
+}
+
+.secao-contato {
+    background-color: var(--bege-fundo);
+
+    padding: 65px 0;
+}
+
+.formulario-parceria {
+    background-color: var(--quase-branco);
+
+    width: 85%;
+    max-width: 850px;
+
+    margin: 0 auto;
+    padding: 35px;
+
+    border-radius: 8px;
+}
+
+.formulario-parceria h2 {
+    font-family: 'Galindo', cursive;
+    font-size: 25px;
+    font-weight: normal;
+
+    color: var(--marrom);
+
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.formulario-parceria > p {
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 14px;
+
+    line-height: 1.6;
+    color: var(--marrom);
+
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.pagina-parcerias .form-label {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    color: var(--marrom);
+
+    margin-bottom: 7px;
+}
+
+.pagina-parcerias .form-control {
+    width: 100%;
+
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 13px;
+
+    color: var(--marrom);
+    background-color: var(--quase-branco);
+
+    border: 1px solid var(--laranja);
+    border-radius: 5px;
+
+    padding: 11px 12px;
+
+    transition: 0.3s;
+}
+
+.pagina-parcerias .form-control::placeholder {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 12px;
+
+    color: #8B7B70;
+}
+
+.pagina-parcerias .form-control:focus {
+    background-color: var(--quase-branco);
+
+    border-color: var(--laranja);
+
+    box-shadow: 0 0 0 0.15rem rgba(230, 81, 0, 0.15);
+
+    outline: none;
+}
+
+.pagina-parcerias select.form-control {
+    cursor: pointer;
+}
+
+.pagina-parcerias textarea.form-control {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.btn-enviar-parceria {
+    margin-top: 25px;
+
+    background-color: var(--laranja);
+    color: var(--quase-branco);
+
+    border: none;
+    border-radius: 5px;
+
+    padding: 11px 25px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.btn-enviar-parceria:hover {
+    background-color: var(--marrom);
+    color: var(--quase-branco);
+}
+
+.btn-enviar-parceria i {
+    margin-right: 5px;
+}
+
+@media (max-width: 768px) {
+
+    .banner-parcerias {
+        min-height: 220px;
+        padding: 35px 0 45px;
+    }
+
+    .banner-parcerias h1 {
+        font-size: 27px;
+    }
+
+    .banner-parcerias p {
+        font-size: 13px;
+    }
+
+    .apresentacao-parcerias {
+        padding: 40px 15px 25px;
+    }
+
+    .texto-apresentacao h2 {
+        font-size: 23px;
+    }
+
+    .texto-apresentacao p {
+        font-size: 14px;
+    }
+
+    .secao-parceiros {
+        padding: 35px 0 50px;
+    }
+
+    .titulo-secao h2 {
+        font-size: 22px;
+    }
+
+    .titulo-secao p {
+        font-size: 14px;
+    }
+
+    .chamada-parceria {
+        padding: 45px 20px;
+    }
+
+    .chamada-conteudo h2 {
+        font-size: 24px;
+    }
+
+    .formulario-parceria {
+        width: 95%;
+        padding: 25px 18px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .banner-parcerias h1 {
+        font-size: 24px;
+    }
+
+    .banner-parcerias p {
+        font-size: 12px;
+    }
+
+    .texto-apresentacao h2 {
+        font-size: 20px;
+    }
+
+    .texto-apresentacao p {
+        font-size: 13px;
+    }
+
+    .card-parceiro {
+        padding: 25px 18px;
+    }
+
+    .card-parceiro h3 {
+        font-size: 17px;
+    }
+
+    .chamada-conteudo h2 {
+        font-size: 21px;
+    }
+
+    .chamada-conteudo p {
+        font-size: 12px;
+    }
+
+    .chamada-icone {
+        font-size: 32px;
+    }
+
+    .frase-destaque {
+        font-size: 14px;
+    }
+
+    .formulario-parceria {
+        width: 100%;
+        padding: 22px 16px;
+    }
+
+    .formulario-parceria h2 {
+        font-size: 21px;
+    }
+
+}

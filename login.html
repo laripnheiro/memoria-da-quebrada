@@ -19,17 +19,16 @@
                      class="login-logo rounded-circle d-block mx-auto">
                 <h2 class="text-center login-titulo">Entrar</h2>
 
-                <form action="#" method="post">
+                <form method="post" id="login">
                     <div class="mb-3 campo">
-                        <input type="email" class="form-control" id="loginform"
+                        <input type="email" class="form-control" name="email"
                                placeholder="E-mail" required>
                     </div>
                     <div class="mb-3 campo">
-                        <input type="password" class="form-control" id="password"
+                        <input type="password" class="form-control" name="password"
                                placeholder="Senha" required>
                     </div>
-                    <!-- w-100 = botão com largura total do card -->
-                    <button class="btn btn-primary w-100" type="submit">Entrar</button>
+                    <button class="btn btn-primary w-100" type="submit" id="bttEntrar" >Entrar</button>
                 </form>
 
                 <div class="text-center mt-3">
