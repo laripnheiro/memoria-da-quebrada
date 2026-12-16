@@ -4,12 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <title>Minhas Postagens - Memórias da Quebrada</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <link rel="stylesheet" href="./css/stylebase.css">
+    <link rel="stylesheet" href="./css/styleperfil.css">
 
 </head>
 
@@ -50,6 +51,130 @@
             </div>
         </div>
     </nav>
+    <main>
+
+    <div class="layout-conteiner">
+
+        <aside class="barra-lateral">
+            <div class="perfil">
+                <img src="./img/perfil.png" alt="Foto de Perfil" class="avatar-perfil">
+
+                <div class="nome-e-lapis">
+                    <h2 class="nome-usuario">Laiza Linda</h2>
+                    <a href="editarperfil.html">
+                        <img src="./img/lapis.perfil.png" alt="Editar Perfil" class="lapis">
+                    </a>
+                </div>
+            </div>
+
+            <nav class="menu-perfil">
+                <ul>
+                    <li class="minhas-postagens"><a href="#">Minhas Postagens</a></li>
+                    <li class="fav"><a href="favoritos.html">Favoritos</a></li>
+                    <li class="salvos"><a href="salvos.html">Salvos</a></li>
+                    <li class="comentarios"><a href="comentarios.html">Comentários</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="conteudo">
+            <h1 class="titulo">Minhas Postagens</h1>
+
+            <div class="categorias">
+                <a  type="button" class="botao-nova-postagem" href="compar.html">+ Nova Postagem</a>
+
+                <div class="filtros">
+                    <button class="botao-filtro filtro-ativo" data-filtro="todas">Todas</button>
+                    <button class="botao-filtro" data-filtro="analise">Análise</button>
+                    <button class="botao-filtro" data-filtro="pendente">Ajuste Pendente</button>
+                    <button class="botao-filtro" data-filtro="concluida">Concluídas</button>
+                </div>
+            </div>
+
+            <section>
+
+                <article class="card-postagem" data-status="analise">
+
+                    <div class="conteudo-card">
+
+                        <div class="cabecalho-card">
+                            <span class="tag-status status-analise">Em Análise</span>
+                            <span class="data-envio">Enviado em 12/10/2026</span>
+                        </div>
+
+                        <h2 class="titulo-postagem">
+                            História da Praça Central e os Primeiros Moradores
+                        </h2>
+
+                        <p class="descricao-postagem">
+                            Um relato sobre como a praça se tornou o ponto de encontro da comunidade nos anos 90.
+                        </p>
+
+                    </div>
+
+                    <div class="acoes-card">
+                        <button class="botao-acao">Ver Detalhes</button>
+                    </div>
+
+                </article>
+
+                <article class="card-postagem" data-status="pendente">
+
+                    <div class="conteudo-card">
+
+                        <div class="cabecalho-card">
+                            <span class="tag-status status-pendente">Ajuste Pendente</span>
+                            <span class="data-envio">Enviado em 05/10/2026</span>
+                        </div>
+
+                        <h2 class="titulo-postagem">
+                            Entrevista com os Antigos Comerciantes do Bairro
+                        </h2>
+
+                        <p class="descricao-postagem">
+                            Memórias dos primeiros comércios locais e a evolução da nossa feira livre.
+                        </p>
+
+                    </div>
+
+                    <div class="acoes-card">
+                        <button class="botao-acao">Ver Detalhes</button>
+                    </div>
+
+                </article>
+
+                <article class="card-postagem" data-status="concluida">
+
+                    <div class="conteudo-card">
+
+                        <div class="cabecalho-card">
+                            <span class="tag-status status-concluida">Concluída</span>
+                            <span class="data-envio">Enviado em 20/09/2026</span>
+                        </div>
+
+                        <h2 class="titulo-postagem">
+                            O Futebol de Várzea e o Primeiro Campeonato do Bairro
+                        </h2>
+
+                        <p class="descricao-postagem">
+                            Registros fotográficos e depoimentos dos jogadores dos times tradicionais da região.
+                        </p>
+
+                    </div>
+
+                    <div class="acoes-card">
+                        <button class="botao-acao">Ver Detalhes</button>
+                    </div>
+
+                </article>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    </main>
     <footer class="footer">
         <div class="footer-banner"></div>
         <div class="footer-container">
@@ -91,6 +216,7 @@
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script src="./src/script.js"></script>
 </body>
 
 </html>

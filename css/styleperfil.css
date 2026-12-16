@@ -1,0 +1,478 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF3D6;
+}
+
+.layout-conteiner {
+    display: flex;
+    padding: 20px;
+}
+
+
+.barra-lateral {
+    width: 280px;
+    background-color: #FFEAB3;
+    padding: 30px 20px;
+    border-right: 1px solid #e0d5c5;
+}
+
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.avatar-perfil {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.nome-e-lapis {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nome-usuario {
+    font-size: 20px;
+    color: #2D1D1A;
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: 600;
+}
+
+.lapis {
+    width: 16px;
+    height: 16px;
+}
+
+.menu-perfil ul {
+    list-style: none;
+}
+
+.menu-perfil li {
+    margin-bottom: 12px;
+}
+
+.menu-perfil a {
+    display: block;
+    padding: 6px;
+    color: #2b1e1a;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+.menu-perfil li.minhas-postagens a {
+    font-weight: bold;
+    color: #E65100;
+}
+
+.conteudo {
+    flex: 1;
+    padding-left: 30px;
+}
+
+.titulo {
+    font-family: 'Galindo', cursive;
+    font-size: 28px;
+    color: #2b1e1a;
+    margin-bottom: 25px;
+}
+
+.categorias {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.botao-nova-postagem {
+    background-color: #f7941d;
+    color: #ffffff;
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: 700;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.filtros {
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.botao-filtro {
+    background-color: transparent;
+    border: 1px solid #dcd0c0;
+    padding: 8px 16px;
+    border-radius: 15px;
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: 400;
+    color: #55443d;
+    font-size: 14px;
+}
+
+.botao-filtro.filtro-ativo {
+    background-color: #2b1e1a;
+    color: #ffffff;
+    border-color: #2b1e1a;
+}
+
+.card-postagem {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #e5d7c3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.conteudo-card {
+    flex: 1;
+}
+
+.cabecalho-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.titulo-postagem {
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #2b1e1a;
+    margin-bottom: 8px;
+}
+
+.descricao-postagem {
+    font-family: 'Instrument Sans', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: #555555;
+}
+
+.tag-status {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.status-analise {
+    background-color: #FFE6C7;
+    color: #E65100;
+}
+
+.status-pendente {
+    background-color: #FFEBEE;
+    color: #C62828;
+}
+
+.status-concluida {
+    background-color: #E8F5E9;
+    color: #2E7D32;
+}
+
+.data-envio {
+    font-family: 'Instrument Sans', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: #777777;
+}
+
+
+.botao-acao {
+    background-color: transparent;
+    border: 1px solid #2b1e1a;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: 600;
+    color: #2b1e1a;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+.foto-atual {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.texto-ajuda {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 13px;
+    color: #2D1D1A;
+    margin-top: 5px;
+}
+
+.formulario-postagem {
+    width: 100%;
+    max-width: 650px;
+    background-color: #FFEAB3;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e0d5c5;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    gap: 8px;
+}
+
+.campo-form label {
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #2D1D1A;
+}
+
+.input-form,
+.textarea-form {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dcd0c0;
+    border-radius: 8px;
+    background-color: #FFF9EB;
+    color: #2D1D1A;
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 15px;
+}
+
+.botoes-form {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.botao-enviar {
+    background-color: #E65100;
+    color: #ffffff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 20px;
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.botao-cancelar {
+    color: #2D1D1A;
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+
+.subtitulo-salvos {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 15px;
+    color: #777777;
+    margin-top: -15px;
+    margin-bottom: 25px;
+}
+
+.card-salvo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-left: 5px solid #E65100;
+}
+
+.numero-salvo {
+    width: 48px;
+    height: 48px;
+    line-height: 48px;
+    text-align: center;
+    border-radius: 50%;
+    background-color: #FFE6C7;
+    color: #E65100;
+    font-family: 'Galindo', cursive;
+    font-size: 18px;
+}
+
+.conteudo-card-salvo {
+    flex: 1;
+}
+
+.acoes-card-salvos {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.botao-ler {
+    background-color: #E65100;
+    border-color: #E65100;
+    color: #ffffff;
+}
+
+.botao-remover {
+    background-color: transparent;
+    border-color: #dcd0c0;
+    color: #55443d;
+}
+
+
+.subtitulo-comentarios {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 15px;
+    color: #2D1D1A;
+    margin-top: -15px;
+    margin-bottom: 25px;
+}
+
+.card-comentario {
+    background-color: #FFF9EB;
+    border-color: #FAD77E;
+}
+
+.texto-meu-comentario {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 16px;
+    color: #2D1D1A;
+    margin-bottom: 12px;
+}
+
+.subtitulo-favoritos,
+.subtitulo-comentarios {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 15px;
+    color: #2D1D1A;
+    margin-top: -15px;
+    margin-bottom: 25px;
+}
+
+.card-favorito {
+    background-color: #FFF9EB;
+    border-color: #FAD77E;
+}
+
+.botao-ver-favorito {
+    background-color: #E65100;
+    border-color: #E65100;
+    color: #FFF9EB;
+}
+
+.card-favorito .botao-remover {
+    background-color: #FFEAB3;
+    border-color: #FAD77E;
+    color: #2D1D1A;
+}
+
+
+
+
+@media (max-width: 768px) {
+    .layout-conteiner {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .barra-lateral {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #e0d5c5;
+        margin-bottom: 20px;
+    }
+
+    .conteudo {
+        padding-left: 0;
+    }
+
+    .categorias {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .filtros {
+        flex-wrap: wrap;
+    }
+
+    .card-postagem {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .acoes-card {
+        width: 100%;
+    }
+
+    .botao-acao {
+        width: 100%;
+        cursor: pointer;
+    }
+
+    .formulario-postagem {
+    width: 100%;
+    padding: 20px;
+}
+
+.botoes-form {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.botao-enviar {
+    width: 100%;
+}
+
+.card-salvo {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.numero-salvo {
+    margin-bottom: 5px;
+}
+
+.acoes-card-salvos {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.acoes-card-salvos .botao-acao {
+    width: 100%;
+}
+
+
+.card-comentario {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.card-comentario .acoes-card {
+    width: 100%;
+}
+
+.card-comentario .botao-acao {
+    width: 100%;
+}
+
+}

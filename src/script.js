@@ -124,3 +124,28 @@ form.addEventListener('keydown', function (e) {
         fazerLogin();
     }
 });
+
+
+
+
+
+ const campoFoto = document.getElementById('foto');
+const fotoPreview = document.getElementById('foto-preview');
+const fotoMenu = document.getElementById('foto-perfil-menu');
+
+campoFoto.addEventListener('change', function () {
+
+    const arquivo = campoFoto.files[0];
+
+    if (arquivo) {
+        const leitor = new FileReader();
+
+        leitor.onload = function () {
+            fotoPreview.src = leitor.result;
+            fotoMenu.src = leitor.result;
+        };
+
+        leitor.readAsDataURL(arquivo);
+    }
+
+});
